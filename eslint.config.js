@@ -18,5 +18,11 @@ export default defineConfig([
     languageOptions: {
       globals: globals.browser,
     },
+    rules: {
+      "@typescript-eslint/no-explicit-any": "error",
+      "@typescript-eslint/consistent-type-imports": "error",
+      "no-console": ["warn", {allow: ["warn", "error"] }],
+      "eqeqeq": "error", // Requires the use of === instead of == (Obliga a poner === y no / en vez de ==). OJO
+    },
   },
 ])
